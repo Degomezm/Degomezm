@@ -1,12 +1,27 @@
-👋 Hi, I’m Daniel Gómez :cat:
-Industrial Engineer and Meta Back-End Developer Student
+# Daniel Esteban Gómez Montoya
 
-- 👀 I’m interested in Software Development :chart_with_upwards_trend:, Data Science:rocket:, Automation IT :turtle:, , Videogame :video_game:
-- 🌱 I’m currently learning Python :snake:, Django, Bash, SQL, Linux :penguin: PowerBI :bar_chart: React ⚛️
-- 💞️ I’m looking to collaborate on project that can give me experience :fire: and knowledge :books:
-- 📫 How to reach me daniestegomont@gmail.com :email:
+**Ingeniero industrial · Datos, BI y automatización** · Medellín, Colombia
 
-<!---
-Degomezm/Degomezm is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Entiendo el proceso de negocio, lo traduzco en requerimientos y construyo la solución con datos y tecnología. Tengo más de ocho años de trayectoria en educación superior pública y manufactura de dispositivos médicos, y más de cuatro en programación, automatización, ingeniería de datos y Business Intelligence.
+
+## Qué hago
+
+- **Integración y ETL:** Python, SQL, SQL Server y PostgreSQL
+- **Business Intelligence:** Power BI, DAX y Power Query
+- **Automatización de procesos:** Python y Excel avanzado
+
+## Proyectos
+
+| Proyecto | Tipo | Estado |
+|---|---|---|
+| Plataforma de datos de ventas: Python, PostgreSQL y Power BI | Caso personal con datos públicos | En preparación |
+| [Little Lemon API](https://github.com/Degomezm/Little-Lemon): API REST con Django y pruebas | Proyecto de curso | Terminado |
+
+## Formación
+
+- **Especialización en Big Data**, UNIMINUTO. Plan de estudios finalizado en diciembre de 2026, pendiente de grado.
+- **Ingeniería Industrial**
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/degomezm/)
